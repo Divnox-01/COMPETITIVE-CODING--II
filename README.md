@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0145-binary-tree-postorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0145-binary-tree-postorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -36,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0301-remove-invalid-parentheses) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0662-maximum-width-of-binary-tree) |
 ## Binary Tree
@@ -43,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0145-binary-tree-postorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Divnox-01/COMPETITIVE-CODING--II/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
